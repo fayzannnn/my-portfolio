@@ -1,7 +1,30 @@
 export const projects = [
   {
-    slug: "visacheck-ai",
+    slug: "nomad-travels",
     number: "01",
+    name: "Nomad Travels",
+    category: "FULL STACK · TRAVEL",
+    summary: "A travel planning platform for exploring affordable group trips across India, comparing package tiers, and sending trip inquiries.",
+    description:
+      "Built Nomad Travels, a full-stack travel planning platform that helps travellers explore affordable trips across India, compare Standard, Moderate, and Premium packages, review day-by-day itineraries, download itinerary PDFs, and submit planning inquiries. The platform also includes an admin dashboard for managing packages, homepage content, customer inquiries, and traveller reviews.",
+    problem:
+      "Travellers need a clear way to compare trip options and itineraries, while the platform handles planning requests and package updates without online bookings or payments.",
+    solution:
+      "Created a destination and package browsing experience with tiered plans and detailed itineraries, supported by inquiry and review workflows and admin tools for managing site content.",
+    role: "Full-stack development",
+    stack: ["React", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "jsPDF"],
+    github: "https://github.com/fayzannnn/travel-project",
+    demo: "https://travel-project-ldlq.onrender.com",
+    highlights: [
+      "Added Standard, Moderate, and Premium trip plans with pricing, accommodation, duration, and day-by-day itineraries.",
+      "Implemented itinerary PDF downloads, trip-planning inquiries, and traveller reviews.",
+      "Built admin tools for packages, homepage content, inquiries, and review moderation.",
+      "Designed the platform around trip inquiries rather than online booking or payment.",
+    ],
+  },
+  {
+    slug: "visacheck-ai",
+    number: "02",
     name: "VisaCheck AI",
     category: "AI · FULL STACK",
     summary: "An AI-assisted visa eligibility verification experience designed to make travel requirements easier to understand.",
@@ -24,7 +47,7 @@ export const projects = [
   },
   {
     slug: "royal-fitness",
-    number: "02",
+    number: "03",
     name: "Royal Fitness",
     category: "FULL STACK",
     summary: "A MERN fitness club management app with Razorpay payments, Google sign-in, trainer management and an admin dashboard.",
@@ -43,29 +66,6 @@ export const projects = [
       "Integrated Razorpay payments and Google OAuth sign-in.",
       "Built admin dashboards with trainer management and Excel export.",
       "Deployed the Express backend to Render and the React frontend to Vercel.",
-    ],
-  },
-  {
-    slug: "developer-ui-lab",
-    number: "03",
-    name: "Developer UI Lab",
-    category: "FRONTEND",
-    summary: "A collection of responsive UI experiments, reusable components, and interaction patterns.",
-    description:
-      "A frontend playground for practicing responsive layouts, accessibility, component composition, and polished interaction states.",
-    problem:
-      "Small interface experiments are useful for learning, but they are easier to demonstrate when presented consistently.",
-    solution:
-      "Create a focused gallery of experiments with a short explanation of the goal and implementation choices behind each one.",
-    role: "Frontend development",
-    stack: ["React", "JavaScript", "Tailwind CSS", "CSS"],
-    image: "/images/ui-lab-preview.png",
-    github: "https://github.com/fayzannnn",
-    demo: "",
-    highlights: [
-      "Built reusable interface patterns.",
-      "Practiced responsive and keyboard-accessible interactions.",
-      "Kept layout and content data separate from presentation.",
     ],
   },
 ];

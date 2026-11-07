@@ -4,22 +4,22 @@ export default {
   theme: {
     extend: {
       colors: {
-        void: "#090B10",
-        panel: "#10141C",
-        neon: "#B7FF3C",
-        cyber: "#00E5FF",
-        magenta: "#FF3CAC",
+        void: "#080706",
+        panel: "#14110D",
+        neon: "#D9A95B",
+        cyber: "#E7D0A7",
+        magenta: "#C57B56",
       },
       fontFamily: {
-        sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
-        display: ["Space Grotesk", "Inter", "sans-serif"],
+        sans: ["DM Sans", "Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+        display: ["Cormorant Garamond", "Georgia", "serif"],
         mono: ["JetBrains Mono", "ui-monospace", "monospace"],
       },
       boxShadow: {
-        neon: "0 0 45px rgba(183, 255, 60, 0.12)",
+        neon: "0 0 45px rgba(217, 169, 91, 0.12)",
       },
       backgroundImage: {
-        "cyber-grid": "linear-gradient(rgba(183,255,60,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(183,255,60,.045) 1px, transparent 1px)",
+        "cyber-grid": "linear-gradient(rgba(217,169,91,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(217,169,91,.045) 1px, transparent 1px)",
       },
     },
   },

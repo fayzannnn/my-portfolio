@@ -6,7 +6,7 @@ const milestones = [
   { date: "INTERNSHIP", title: "Intern at Daxy Private Limited", detail: "Worked on a BMC-related digital governance initiative, handling and operating vendors' data accurately.", icon: BriefcaseBusiness },
   { date: "LEADERSHIP", title: "Sports Event Head", detail: "Led the planning and coordination of sports events, working with teams and deadlines.", icon: Users },
   { date: "CERTIFICATION", title: "Full Stack Development at Techpatshala", detail: "Currently deepening my MERN skills with structured, project-based training.", icon: Award },
-  { date: "PROJECTS", title: "Building real applications", detail: "Royal Fitness, VisaCheck AI and a set of React mini projects using Context API, Redux and Zustand.", icon: Rocket },
+  { date: "PROJECTS", title: "Building real applications", detail: "Nomad Travels, Royal Fitness, and VisaCheck AI: projects exploring travel planning, fitness workflows, and AI-assisted tools.", icon: Rocket },
 ];
 
 export default function JourneyTimeline() {

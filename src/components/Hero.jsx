@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight, Download, Github, Linkedin } from "lucide-react";
+import { ArrowRight, Download, Github, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
 import Typewriter from "./Typewriter";
 
@@ -14,12 +14,12 @@ export default function Hero() {
             Open to full-stack opportunities
           </div>
           <p className="eyebrow">MERN full-stack developer</p>
-          <h1 className="mt-5 max-w-4xl font-display text-5xl font-bold leading-[.98] tracking-[-.055em] text-white sm:text-7xl xl:text-8xl">
-            I BUILD
+          <h1 className="mt-5 max-w-4xl font-display text-6xl font-medium leading-[.84] tracking-[-.035em] text-white sm:text-8xl xl:text-9xl">
+            I build
             <br />
-            DIGITAL
+            with
             <br />
-            <span className="shimmer-text">EXPERIENCES.</span>
+            <span className="shimmer-text">intention.</span>
           </h1>
           <p className="mt-7 max-w-xl text-base leading-8 text-zinc-400 sm:text-lg">
             I build responsive, accessible web applications with MongoDB, Express, React and Node.js, and I am exploring how to bring ML into them.
@@ -35,32 +35,18 @@ export default function Hero() {
           </div>
         </motion.div>
 
-        <motion.div initial={{ opacity: 0, scale: .97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .7, delay: .12 }} className="relative mx-auto w-full max-w-lg">
-          <div className="absolute -inset-5 rounded-3xl border border-neon/10" />
-          <div className="panel float relative overflow-hidden shadow-neon">
-            <div className="flex items-center justify-between border-b border-white/10 px-4 py-3">
-              <div className="flex gap-1.5"><span className="h-2.5 w-2.5 rounded-full bg-magenta/80" /><span className="h-2.5 w-2.5 rounded-full bg-yellow-400/80" /><span className="h-2.5 w-2.5 rounded-full bg-neon/80" /></div>
-              <span className="font-mono text-[10px] tracking-wider text-zinc-500">developer.profile</span>
-              <span className="font-mono text-[10px] text-neon">LIVE</span>
-            </div>
-            <div className="scanline space-y-5 p-5 sm:p-7">
-              <p className="font-mono text-xs text-zinc-500">{"// system profile"}</p>
-              <div className="font-mono text-sm leading-7">
-                <p><span className="text-magenta">const</span> <span className="text-cyber">developer</span> = {"{"}</p>
-                <p className="pl-4 text-zinc-300">role: <span className="text-neon">"<Typewriter words={["Full Stack Developer", "MERN Developer", "ML Enthusiast"]} />"</span>,</p>
-                <p className="pl-4 text-zinc-300">focus: <span className="text-neon">"MERN & AI/ML"</span>,</p>
-                <p className="pl-4 text-zinc-300">mindset: <span className="text-neon">"Always learning"</span>,</p>
-                <p className="pl-4 text-zinc-300">status: <span className="text-neon">"Building"</span></p>
-                <p>{"};"}</p>
-              </div>
-              <div className="rounded-xl border border-white/10 bg-black/20 p-4">
-                <div className="mb-3 flex items-center justify-between"><span className="font-mono text-xs text-zinc-400">CURRENT STACK</span><span className="text-xs text-cyber">04 MODULES</span></div>
-                <div className="flex flex-wrap gap-2">{["MongoDB", "Express", "React", "Node.js"].map((tag) => <span key={tag} className="rounded-md border border-white/10 px-2.5 py-1.5 font-mono text-xs text-zinc-300">{tag}</span>)}</div>
-              </div>
-              <div className="flex items-center gap-2 font-mono text-xs text-zinc-500"><ArrowDown size={14} className="text-neon" /> scroll to inspect projects</div>
-            </div>
+        <motion.div initial={{ opacity: 0, scale: .97 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .7, delay: .12 }} className="relative mx-auto flex min-h-[420px] w-full max-w-lg flex-col items-center justify-center overflow-hidden">
+          <div className="seed-stage absolute inset-0" />
+          <div className="seed-orbit" aria-hidden="true" />
+          <div className="seed-core" aria-hidden="true" />
+          <div className="absolute left-2 top-8 font-mono text-[10px] uppercase tracking-[.24em] text-amber-100/45 sm:left-7">
+            <span className="block text-neon/80">01 / beginning</span>
+            Curious by nature
           </div>
-          <div className="absolute -bottom-5 -left-3 hidden rounded-xl border border-cyber/20 bg-[#0b1118] px-4 py-3 font-mono text-xs text-cyber sm:block">{"<code />"} clean & purposeful</div>
+          <div className="absolute bottom-8 right-2 text-right font-mono text-[10px] uppercase tracking-[.24em] text-amber-100/45 sm:right-7">
+            <span className="block text-neon/80">always in progress</span>
+            <Typewriter words={["Full-stack developer", "MERN builder", "ML enthusiast"]} />
+          </div>
         </motion.div>
       </div>
     </section>
