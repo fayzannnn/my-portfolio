@@ -3,21 +3,22 @@ export const projects = [
     slug: "nomad-travel",
     number: "01",
     name: "Nomad Travel",
-    category: "TRAVEL",
-    summary: "A travel project centered on discovering destinations and planning your next trip.",
+    category: "FULL STACK · TRAVEL",
+    summary: "A travel platform for exploring destination packages, submitting trip inquiries, and sharing reviews.",
     description:
-      "Nomad Travel is a travel-focused project created to make destination discovery and trip planning feel clear and approachable.",
+      "Nomad Travel is a full-stack travel platform where users can explore destination packages, submit trip inquiries, and share reviews. It also includes an admin dashboard to manage packages, homepage content, inquiries, and review moderation.",
     problem:
       "Finding inspiration for a trip and organizing travel plans can feel scattered across different sources.",
     solution:
-      "Bring travel discovery and planning together in a focused experience.",
-    role: "Project development",
-    stack: [],
+      "Combine destination discovery and trip inquiries with an admin dashboard for managing travel packages and user-generated content.",
+    role: "Full-stack development",
+    stack: ["React", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "bcrypt"],
     github: "",
-    demo: "",
+    demo: "https://travel-project-ldlq.onrender.com/",
     highlights: [
-      "Focused the experience on travel inspiration and destination discovery.",
-      "Presented trip planning in a clear, approachable way.",
+      "Built destination package browsing, trip inquiry submission, and customer reviews.",
+      "Developed an admin dashboard to manage packages and homepage content.",
+      "Added inquiry management and review moderation workflows.",
     ],
   },
   {
